@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿const int LimiteEmprestimos = 2;
 const int PrazoDias = 7;
 
@@ -11,6 +12,23 @@ int diaRetirada = 18;
 
 string nomeEstado = statusEquipamento switch
 {
+=======
+const int LimiteEmprestimos = 2;
+const int PrazoDias = 7;
+
+
+int statusEquipamento = 0;
+
+bool usuarioAtivo = true;
+bool possuiAtraso = false;
+int emprestimosAtivosOuPendentes = 1;
+int diaRetirada = 18;
+
+
+string nomeEstado = statusEquipamento switch
+{
+    // 0: disponivel | 1: reservado | 2: emprestado | 3: em manutencao
+>>>>>>> ae45876e2792d249622780e34e3863b80781562f
     0 => "disponivel",
     1 => "reservado",
     2 => "emprestado",
@@ -47,4 +65,8 @@ else
 bool podeRegistrarDevolucao = statusEquipamento == 2;
 Console.WriteLine(podeRegistrarDevolucao
     ? "Devolucao valida: emprestimo ativo pode ser encerrado."
+<<<<<<< HEAD
     : "Devolucao invalida: so se aplica a equipamento emprestado.");
+=======
+    : "Devolucao invalida: so se aplica a equipamento emprestado.");
+>>>>>>> ae45876e2792d249622780e34e3863b80781562f
