@@ -1,0 +1,16 @@
+C:\Users\scppu\Campuslab\bin\Debug\net11.0\Campuslab.exe
+C:\Users\scppu\Campuslab\bin\Debug\net11.0\Campuslab.deps.json
+C:\Users\scppu\Campuslab\bin\Debug\net11.0\Campuslab.runtimeconfig.json
+C:\Users\scppu\Campuslab\bin\Debug\net11.0\Campuslab.runtimeconfig.dev.json
+C:\Users\scppu\Campuslab\bin\Debug\net11.0\Campuslab.dll
+C:\Users\scppu\Campuslab\bin\Debug\net11.0\Campuslab.pdb
+C:\Users\scppu\Campuslab\obj\Debug\net11.0\Campuslab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\scppu\Campuslab\obj\Debug\net11.0\Campuslab.AssemblyInfoInputs.cache
+C:\Users\scppu\Campuslab\obj\Debug\net11.0\Campuslab.AssemblyInfo.cs
+C:\Users\scppu\Campuslab\obj\Debug\net11.0\Campuslab.csproj.CoreCompileInputs.cache
+C:\Users\scppu\Campuslab\obj\Debug\net11.0\Campuslab.dll
+C:\Users\scppu\Campuslab\obj\Debug\net11.0\refint\Campuslab.dll
+C:\Users\scppu\Campuslab\obj\Debug\net11.0\Campuslab.pdb
+C:\Users\scppu\Campuslab\obj\Debug\net11.0\Campuslab.genruntimeconfig.cache
+C:\Users\scppu\Campuslab\obj\Debug\net11.0\ref\Campuslab.dll
+C:\Users\scppu\Campuslab\obj\Debug\net11.0\Campuslab.csproj.Up2Date
